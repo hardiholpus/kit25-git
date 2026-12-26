@@ -38,3 +38,61 @@ Merge ühendab kaks haru ja võib luua eraldi merge-commit'i, mistõttu on graaf
 Rebase tõstab commit'id uuele alusele ja muudab ajaloo sirgjoonelisemaks, sest commit'id paiknevad üksteise järel.
 
 Git Reflog näitab kohaliku repositooriumi viidete, näiteks HEAD-i liikumiste ajalugu ning aitab vajadusel varasemaid commit'e taastada.
+
+
+
+## Terminal
+
+### Käsurea kohandamine
+
+Selle ülesande käigus katsetasin Git Bashi välimuse ja kasutusmugavuse parandamist.
+
+Proovisin Starshipi, mis muudab terminali käsurea informatiivsemaks ja näitab aktiivset Giti haru. Lisaks katsetasin FiraCode Nerd Fonti, mis võimaldab terminalis kuvada erinevaid ikoone ja sümboleid.
+
+### Proovitud tööriistad
+
+- **eza:** võimaldab failide ja kaustade sisu kuvada värviliselt ning ülevaatlikumalt.
+- **bat:** võimaldab failide sisu lugeda koos süntaksi esiletõstmise ja reanumbritega.
+
+Minu arvates oli kõige kasulikum eza, sest see muudab failide ja kaustade vaatamise lihtsamaks ja mugavamaks.
+
+### Mis on Nerd Font ja ligatuur?
+
+**Nerd Font** on programmeerimiseks sobiv font, millele on lisatud palju ikoone ja erisümboleid. Neid kasutatakse näiteks terminalis Giti harude ja kaustade tähistamiseks.
+
+**Ligatuur** tähendab seda, et mitu märki kuvatakse visuaalselt ühe sümbolina. Näiteks `=>` võib välja näha nagu nool, kuid tegelikult jäävad tekstifailis alles mõlemad märgid.
+
+
+### Kokkuvõte
+
+Käsurea kohandamine muutis terminali minu jaoks visuaalselt meeldivamaks ja informatiivsemaks. Sain teada, kuidas prompti, fontide ja lisatööriistade abil terminali kasutamist mugavamaks muuta.
+
+
+
+## Ökosüsteem
+
+### GitHub CLI
+
+Selle ülesande käigus tutvusin GitHub CLI tööriistaga, mis võimaldab GitHubi kasutada otse käsurealt. Proovisin käske `gh repo view --web`, `gh issue create` ja `gh issue list`. Lisaks katsetasin pull request'i loomist ja ühendamist käskudega `gh pr create` ja `gh pr merge`.
+
+Minu arvates on GitHub CLI kasulik, sest GitHubis saab erinevaid toiminguid teha ilma brauserit avamata.
+
+### GitHubi alternatiivid
+
+Uurisin GitLabi, Gitea, Codebergi ja Bitbucketi võimalusi.
+
+GitLab erineb GitHubist selle poolest, et seda saab paigaldada ka ettevõtte enda serverisse. Gitea on kerge ja avatud lähtekoodiga Git-repositooriumide haldamise platvorm, mida saab samuti ise majutada.
+
+Codeberg on mittetulunduslik Git-projektide majutusteenus ning Bitbucket on Atlassiani Git-platvorm.
+
+Ettevõtted võivad eelistada oma serveris majutamist, sest see annab suurema kontrolli andmete, turvalisuse ja seadistuste üle.
+
+### Graafiline Giti klient
+
+Proovisin VS Code'i Source Control paneeli, mille abil saab vaadata failide muudatusi, teha commit'e ja hallata Giti projekti.
+
+Minu arvates oli graafiline kasutajaliides algajale mugavam kui käsurida, sest muudatused on visuaalselt paremini nähtavad.
+
+### Kokkuvõte
+
+Sain teada, et GitHubi saab kasutada nii käsurealt kui ka graafilise kasutajaliidese kaudu. Samuti õppisin tundma GitHubi alternatiive ja nende erinevusi. Kõige mugavamaks pidasin VS Code'i Source Control paneeli, kuid GitHub CLI sobib hästi kiireteks toiminguteks.
