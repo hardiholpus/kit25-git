@@ -9,3 +9,5 @@
 ## Filmide kirjeldused
 
 Ruudi on Eesti koguperefilm.
+Avatar on ulmefilm, mille tegevus toimub Pandoral.
+Malev on Eesti ajalooline komöödiafilm.
